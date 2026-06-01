@@ -9,8 +9,8 @@ public class EmailService {
     // ─── EMAIL CONFIGURATION ─────────────────────────────────────
     // Using Gmail SMTP — change these to your Gmail credentials
     // Why Gmail? Free, reliable, easy to set up for development
-    private static final String FROM_EMAIL    = "suhasinigota@gmail.com";
-    private static final String FROM_PASSWORD = "vjexebnpivxfcfzt";
+    private static final String FROM_EMAIL    = "your_gmail@gmail.com";
+    private static final String FROM_PASSWORD = "xyzxyz";
     private static final String FROM_NAME     = "JobPortal";
 
     // ─── SEND EMAIL ──────────────────────────────────────────────
